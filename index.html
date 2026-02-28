@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+  <div class="bg-white p-8 rounded-lg w-full max-w-2xl">
+    <h2 class="text-2xl text-blue-600 font-bold text-center">
+      Get in touch
+    </h2>
+    <p class="text-center text-blue-600 font-bold mb-6">
+      love to hear from you.
+    </p>
+
+    <div class="grid grid-cols-2 gap-4">
+      <div>
+        <input id="name" class="w-full border-2 border-pink-400 p-2 rounded"
+          placeholder="Name*">
+        <p id="e1" class="text-pink-500 text-sm hidden">
+          Please provide your first name.
+        </p>
+      </div>
+
+      <div>
+        <input id="lastname" class="w-full border-2 border-pink-400 p-2 rounded"
+          placeholder="Last name*">
+        <p id="e2" class="text-pink-500 text-sm hidden">
+          Please provide your last name.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4 mt-4">
+      <div>
+        <input id="email" class="w-full border-2 border-pink-400 p-2 rounded"
+          placeholder="Email address*">
+        <p id="e3" class="text-pink-500 text-sm hidden">
+          Please provide your email.
+        </p>
+      </div>
+
+      <div>
+        <input id="phone" class="w-full border-2 border-pink-400 p-2 rounded"
+          placeholder="Phone*">
+        <p id="e4" class="text-pink-500 text-sm hidden">
+          Please provide your phone number.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <textarea id="msg" class="w-full border-2 border-pink-400 p-2 rounded h-28"
+        placeholder="Message*"></textarea>
+      <p id="e5" class="text-pink-500 text-sm hidden">
+        Please provide your message.
+      </p>
+    </div>
+
+    <button onclick="check()"
+      class="bg-pink-500 text-white px-6 py-2 rounded mt-6 block mx-auto">
+      Submit Now
+    </button>
+  </div>
+
+  <script>
+    function check() {
+      if (name.value == "") e1.classList.remove("hidden");
+      else e1.classList.add("hidden");
+
+      if (lastname.value == "") e2.classList.remove("hidden");
+      else e2.classList.add("hidden");
+
+      if (email.value == "") e3.classList.remove("hidden");
+      else e3.classList.add("hidden");
+
+      if (phone.value == "") e4.classList.remove("hidden");
+      else e4.classList.add("hidden");
+
+      if (msg.value == "") e5.classList.remove("hidden");
+      else e5.classList.add("hidden");
+    }
+  </script>
+
+</body>
+</html>
